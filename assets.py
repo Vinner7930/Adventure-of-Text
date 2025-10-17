@@ -1,5 +1,11 @@
 #!/usr/bin/python3
 #Bilder sind ASCII
+
+#Creator of the ASCII Pictures:
+#   princesin1:Laurie Bowman
+#   knights_princes1:Valkyrie
+#   skull:Rowan Crawford
+    
 def castel1():
     print(r"    |>>>                                                      |>>>")
     print(r"    |                     |>>>          |>>>                  |")
